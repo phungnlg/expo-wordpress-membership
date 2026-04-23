@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "WP Membership",
+    "slug": "expo-wordpress-membership",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "wpmember",
+    "newArchEnabled": true,
+    "plugins": ["expo-router", "expo-secure-store"],
+    "extra": {
+      "wpBaseUrl": "https://example.com"
+    }
+  }
+}
